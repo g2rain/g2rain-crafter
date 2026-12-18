@@ -54,6 +54,7 @@
         <g2rain.data.redis.version>1.0.7</g2rain.data.redis.version>
         <g2rain.starter.mybatis.extensions.version>1.0.7</g2rain.starter.mybatis.extensions.version>
         <g2rain.starter.spring.doc.version>1.0.7</g2rain.starter.spring.doc.version>
+        <g2rain.starter.http.service.version>1.0.7</g2rain.starter.http.service.version>
         <g2rain.crafter.version>1.0.10</g2rain.crafter.version>
         <flatten.maven.plugin.version>1.8.0</flatten.maven.plugin.version>
         <jib.maven.plugin.version>3.5.2</jib.maven.plugin.version>
@@ -133,6 +134,11 @@
                 <groupId>com.g2rain</groupId>
                 <artifactId>g2rain-starter-spring-doc</artifactId>
                 <version>${"$"}{g2rain.starter.spring.doc.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.g2rain</groupId>
+                <artifactId>g2rain-starter-http-service</artifactId>
+                <version>${"$"}{g2rain.starter.http.service.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

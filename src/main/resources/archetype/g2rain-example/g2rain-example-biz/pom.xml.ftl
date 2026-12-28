@@ -59,6 +59,14 @@
             <artifactId>g2rain-starter-mybatis-extensions</artifactId>
         </dependency>
         <dependency>
+            <groupId>com.g2rain</groupId>
+            <artifactId>g2rain-starter-http-service</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-restclient</artifactId>
+        </dependency>
+        <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
             <scope>runtime</scope>
